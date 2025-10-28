@@ -1,0 +1,38 @@
+- Tailwind
+
+{ 'lemon_chiffon': { DEFAULT: '#fbf8cc', 100: '#544f07', 200: '#a89e0e', 300: '#ede023', 400: '#f4ec77', 500: '#fbf8cc', 600: '#fcf9d5', 700: '#fcfbe0', 800: '#fdfcea', 900: '#fefef5' }, 'champagne_pink': { DEFAULT: '#fde4cf', 100: '#582a04', 200: '#b05307', 300: '#f67f1e', 400: '#f9b176', 500: '#fde4cf', 600: '#fde9d8', 700: '#feeee2', 800: '#fef4eb', 900: '#fff9f5' }, 'tea_rose_(red)': { DEFAULT: '#ffcfd2', 100: '#5d0006', 200: '#ba000c', 300: '#ff1727', 400: '#ff747e', 500: '#ffcfd2', 600: '#ffdadd', 700: '#ffe3e5', 800: '#ffedee', 900: '#fff6f6' }, 'pink_lavender': { DEFAULT: '#f1c0e8', 100: '#47103d', 200: '#8e1f7a', 300: '#d232b5', 400: '#e279ce', 500: '#f1c0e8', 600: '#f4cded', 700: '#f7d9f1', 800: '#f9e6f6', 900: '#fcf2fa' }, 'mauve': { DEFAULT: '#cfbaf0', 100: '#240f46', 200: '#491f8d', 300: '#6e30d1', 400: '#9f76e1', 500: '#cfbaf0', 600: '#d9c9f3', 700: '#e3d7f6', 800: '#ece4f9', 900: '#f6f2fc' }, 'jordy_blue': { DEFAULT: '#a3c4f3', 100: '#092448', 200: '#134790', 300: '#1c6bd9', 400: '#5d97ea', 500: '#a3c4f3', 600: '#b7d1f6', 700: '#c9dcf8', 800: '#dbe8fa', 900: '#edf3fd' }, 'non_photo_blue': { DEFAULT: '#90dbf4', 100: '#073747', 200: '#0e6d8d', 300: '#15a4d4', 400: '#49c4ed', 500: '#90dbf4', 600: '#a6e2f6', 700: '#bce9f8', 800: '#d2f1fb', 900: '#e9f8fd' }, 'electric_blue': { DEFAULT: '#8eecf5', 100: '#064247', 200: '#0c848f', 300: '#13c6d6', 400: '#47e1ef', 500: '#8eecf5', 600: '#a5f0f7', 700: '#bbf4f9', 800: '#d2f8fb', 900: '#e8fbfd' }, 'aquamarine': { DEFAULT: '#98f5e1', 100: '#07483a', 200: '#0e9175', 300: '#15d9af', 400: '#50eecc', 500: '#98f5e1', 600: '#adf7e7', 700: '#c2f9ed', 800: '#d6fbf3', 900: '#ebfdf9' }, 'celadon': { DEFAULT: '#b9fbc0', 100: '#05520c', 200: '#0aa419', 300: '#13f129', 400: '#65f673', 500: '#b9fbc0', 600: '#c5fccb', 700: '#d4fcd8', 800: '#e2fde5', 900: '#f1fef2' } }
+
+- CSV
+
+fbf8cc,fde4cf,ffcfd2,f1c0e8,cfbaf0,a3c4f3,90dbf4,8eecf5,98f5e1,b9fbc0
+
+- With #
+
+#fbf8cc, #fde4cf, #ffcfd2, #f1c0e8, #cfbaf0, #a3c4f3, #90dbf4, #8eecf5, #98f5e1, #b9fbc0
+
+- Array
+
+["fbf8cc","fde4cf","ffcfd2","f1c0e8","cfbaf0","a3c4f3","90dbf4","8eecf5","98f5e1","b9fbc0"]
+
+- Object
+
+{"Lemon chiffon":"fbf8cc","Champagne pink":"fde4cf","Tea rose (red)":"ffcfd2","Pink lavender":"f1c0e8","Mauve":"cfbaf0","Jordy Blue":"a3c4f3","Non Photo blue":"90dbf4","Electric blue":"8eecf5","Aquamarine":"98f5e1","Celadon":"b9fbc0"}
+
+- Extended Array
+
+[{"name":"Lemon chiffon","hex":"fbf8cc","rgb":[251,248,204],"cmyk":[0,1,19,2],"hsb":[56,19,98],"hsl":[56,85,89],"lab":[97,-6,22]},{"name":"Champagne pink","hex":"fde4cf","rgb":[253,228,207],"cmyk":[0,10,18,1],"hsb":[27,18,99],"hsl":[27,92,90],"lab":[92,5,13]},{"name":"Tea rose (red)","hex":"ffcfd2","rgb":[255,207,210],"cmyk":[0,19,18,0],"hsb":[356,19,100],"hsl":[356,100,91],"lab":[87,17,5]},{"name":"Pink lavender","hex":"f1c0e8","rgb":[241,192,232],"cmyk":[0,20,4,5],"hsb":[311,20,95],"hsl":[311,64,85],"lab":[83,24,-13]},{"name":"Mauve","hex":"cfbaf0","rgb":[207,186,240],"cmyk":[14,23,0,6],"hsb":[263,23,94],"hsl":[263,64,84],"lab":[79,18,-24]},{"name":"Jordy Blue","hex":"a3c4f3","rgb":[163,196,243],"cmyk":[33,19,0,5],"hsb":[215,33,95],"hsl":[215,77,80],"lab":[78,0,-27]},{"name":"Non Photo blue","hex":"90dbf4","rgb":[144,219,244],"cmyk":[41,10,0,4],"hsb":[195,41,96],"hsl":[195,82,76],"lab":[84,-17,-20]},{"name":"Electric blue","hex":"8eecf5","rgb":[142,236,245],"cmyk":[42,4,0,4],"hsb":[185,42,96],"hsl":[185,84,76],"lab":[88,-26,-13]},{"name":"Aquamarine","hex":"98f5e1","rgb":[152,245,225],"cmyk":[38,0,8,4],"hsb":[167,38,96],"hsl":[167,82,78],"lab":[91,-32,1]},{"name":"Celadon","hex":"b9fbc0","rgb":[185,251,192],"cmyk":[26,0,24,2],"hsb":[126,26,98],"hsl":[126,89,85],"lab":[93,-32,22]}]
+
+- XML
+
+<palette>
+  <color name="Lemon chiffon" hex="fbf8cc" r="251" g="248" b="204" />
+  <color name="Champagne pink" hex="fde4cf" r="253" g="228" b="207" />
+  <color name="Tea rose (red)" hex="ffcfd2" r="255" g="207" b="210" />
+  <color name="Pink lavender" hex="f1c0e8" r="241" g="192" b="232" />
+  <color name="Mauve" hex="cfbaf0" r="207" g="186" b="240" />
+  <color name="Jordy Blue" hex="a3c4f3" r="163" g="196" b="243" />
+  <color name="Non Photo blue" hex="90dbf4" r="144" g="219" b="244" />
+  <color name="Electric blue" hex="8eecf5" r="142" g="236" b="245" />
+  <color name="Aquamarine" hex="98f5e1" r="152" g="245" b="225" />
+  <color name="Celadon" hex="b9fbc0" r="185" g="251" b="192" />
+</palette>
